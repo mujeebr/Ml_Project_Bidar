@@ -25,3 +25,11 @@ cd .. # come out of backend
 
 cd frontend # enter the frontend
 pip install -r requirements.txt # install
+
+# git init
+# git add backend/ frontend/ README.MD
+# git commit -m "v1"
+
+git remote add origin https://github.com/mujeebr/Ml_Project_Bidar.git
+git branch -M main
+git push -u origin main
